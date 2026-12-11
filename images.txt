@@ -1,1 +1,1 @@
-quay.io/ansible/awx-ee:24.6.1
+python:3.11-slim
